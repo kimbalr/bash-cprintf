@@ -22,13 +22,13 @@ library.
 ### Homebrew (recommended)
 
 ```bash
-brew install antonjk/tap/cprintf
+brew install kimbalr/tap/cprintf
 ```
 
 ### From source
 
 ```bash
-git clone https://github.com/antonjk/bash-cprintf.git
+git clone https://github.com/kimbalr/bash-cprintf.git
 cd bash-cprintf
 make install            # builds dist/cprintf-full and installs it as `cprintf`
 ```

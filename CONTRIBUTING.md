@@ -31,7 +31,7 @@ contributing.
    ```
 3. **Add upstream remote**:
    ```bash
-   git remote add upstream https://github.com/antonjk/bash-cprintf.git
+   git remote add upstream https://github.com/kimbalr/bash-cprintf.git
    ```
 
 ## Development Setup

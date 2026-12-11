@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-REPO="antonjk/bash-cprintf"
+REPO="kimbalr/bash-cprintf"
 echo "Installing bash-cprintf..."
 
 # Download latest release
